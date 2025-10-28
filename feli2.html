@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Conjuring - Movie Info</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <style>
+    body {
+      background-color: #0d0d0d;
+      color: #f5f5f5;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Cool Header with Background Image */
+    header {
+      position: relative;
+      background: url("https://www.artofthetitle.com/assets/sm/upload/8y/zl/xo/ru/con_mt_vars_01.jpg?k=99b87f26ed") no-repeat center center/cover; 
+      height: 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      border-bottom: 3px solid #ff0000;
+    }
+   
+   /* Dark Overlay */
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 1;
+    }
+
+    /* Header Text */
+    header h1, header p {
+      position: relative;
+      z-index: 2;
+    }
+
+    header h1 {
+      font-family: 'Creepster', cursive;
+      font-size: 4rem;
+      font-weight: normal;
+      color: #ff0000;
+      text-shadow: 3px 3px 10px #000;
+    }
+
+    header p {
+      font-style: italic;
+      color: hotpink;
+      font-size: 1.2rem;
+      letter-spacing: 1px;
+    }
+
+    .movie-poster {
+      border-radius: 10px;
+      box-shadow: 0px 0px 25px rgba(255,0,0,0.6);
+      transition: transform 0.3s ease-in-out;
+    }
+    .movie-poster:hover {
+      transform: scale(1.05);
+    }
+    .card {
+      background-color: dimgrey;
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0px 0px 15px rgba(255,255,255,0.1);
+    }
+
+    .highlight {
+      color: #ff0000;
+      font-weight: bold;
+    }
+    .btn-trailer {
+      background-color: #ff0000;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 20px;
+      color: #fff;
+      font-weight: bold;
+      font-family: 'Poppins', sans-serif;
+      box-shadow: 0px 0px 15px rgba(255,0,0,0.6);
+      transition: background 0.3s;
+    }
+    .btn-trailer:hover {
+      background-color: #cc0000;
+    }
+    .cast-img {
+      border-radius: 50%;
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      margin-bottom: 10px;
+      box-shadow: 0px 0px 15px rgba(255,0,0,0.5);
+      transition: transform 0.3s;
+    }
+    .cast-img:hover {
+      transform: scale(1.1);
+    }
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cool Header -->
+  <header>
+    <div>
+      <h1>The Conjuring</h1>
+      <p>"Based on the true case files of the Warrens"</p>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container my-5">
+    <div class="row align-items-center">
+      
+      <!-- Movie Poster -->
+      <div class="col-md-4 text-center">
+        <img src="C:\Users\USER\Downloads\Felicia(05dit24f1066)\images\conjuringposter.jpg" 
+             alt="conjuringposter" 
+             class="img-fluid movie-poster">
+             
+      </div>
+      
+      <!-- Movie Info -->
+      <div class="col-md-8">
+        <div class="card p-4">
+          </h1><h1 class="mb-3">Movie Details</h1>
+          <ul class="list-unstyled">
+
+            <li><span class="highlight">Synopsis:</span></li>
+              <p>The Conjuring is a 2013 American supernatural horror film directed by James Wan and written by Chad Hayes and Carey W. Hayes. It is the inaugural film in The Conjuring Universe franchise. Patrick Wilson and Vera Farmiga star as Ed and Lorraine Warren, paranormal investigators and authors associated with prominent cases of haunting. Their purportedly real-life reports inspired The Amityville Horror story and the associated film franchise. The Warrens come to the assistance of the Perron family, who experienced increasingly disturbing events in their newly occupied farmhouse in Rhode Island in 1971.</p>
+
+            <li><span class="highlight">Release Date:</span></li>
+             <p>July 19, 2013</p>
+
+            <li><span class="highlight">Show Times:</span></li>
+            <p> 2:00 PM | 5:30 PM | 9:00 PM</p>
+
+            <li><span class="highlight">Additional Info:</span></li>
+            <p>Directed by James Wan | Genre: Horror, Thriller</p>
+          </ul>
+          <a href="https://www.youtube.com/watch?v=k10ETZ41q5o" target="_blank" class="btn btn-trailer mt-3">🎥 Watch Trailer</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<!-- See Cast Button-->
+<div class="text-center">
+
+<button class="btn btn-warning mb-3" data-bs-toggle="collapse" data-bs-target="#castSection">
+  See Cast
+</button>
+
+<!-- Cast (hide) -->
+<div class="collapse mt-3" id="castSection">
+  <div class="row text-center">
+    <div class="col-md-3">
+      <img src="C:\Users\USER\Downloads\Felicia(05dit24f1066)\images\edwarren.jpg" alt="edwarren" class="img-fluid rounded">
+      <p>Patrick Wilson<br><small>(Ed Warren)</small></p>
+    </div>
+    <div class="col-md-3">
+      <img src="C:\Users\USER\Downloads\Felicia(05dit24f1066)\images\lorrainewarren.jpg" alt="lorrainewarren" class="img-fluid rounded">
+      <p>Vera Farmiga<br><small>(Lorraine Warren)</small></p>
+    </div>
+    <div class="col-md-3">
+      <img src="C:\Users\USER\Downloads\Felicia(05dit24f1066)\images\judywarren.jpg" alt="Ron Livingston" class="img-fluid rounded">
+      <p>Mia Tomlinson<br><small>(Judy Warren)</small></p>
+    </div>
+    <div class="col-md-3">
+      <img src="C:\Users\USER\Downloads\Felicia(05dit24f1066)\images\tony.jpg" alt="Ben Hardy" class="img-fluid rounded">
+      <p>Ben Hardy<br><small>(Tony Spera)</small></p>
+    </div>
+    
+  </div>
+</div>
+
+
+
+<!-- Bootstrap JS  -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Extra Section -->
+  <div class="container text-center">
+    <div class="alert alert-danger mt-4" role="alert">
+      🎬 Now Showing in Netflix! Dare to watch it at midnight? 👻
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Felicia's Movie Showcase</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
